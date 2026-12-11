@@ -63,7 +63,7 @@ h3 {
 }
 
 .date {
-  color: rgba(17, 39, 32, 0.7);
+  color: #ceca96;
   font-weight: bold;
   margin-bottom: 4px;
 }
@@ -74,23 +74,23 @@ h3 {
 
 .btn-purple {
   background: rgba(17, 39, 32, 0.7);
-  color: #0b200d;
+  color: #ceca96;
 }
 
 .btn-purple:hover {
   background: rgba(17, 39, 32, 0.7);
-  color: #0b200d;
+  color: #ceca96;
 }
 
 .btn-outline-purple {
   border: 1px solid rgba(17, 39, 32, 0.7);
-  color: #e2e8f0;
+  color: #112720;
 }
 
 .btn-outline-purple:hover,
 .btn-outline-purple.active {
   background: rgba(17, 39, 32, 0.7);
-  color: #0b200d;
+  color: #ceca96;
   border-color: rgba(17, 39, 32, 0.7);
 }
 
@@ -104,7 +104,7 @@ h3 {
 
 .list-group-item.active {
   background: rgba(17, 39, 32, 0.7);
-  color: #0b200d;
+  color: #ceca96;
   border-color: rgba(17, 39, 32, 0.7);
 }
 
