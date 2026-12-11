@@ -105,6 +105,7 @@ h3 {
 .list-group-item.active {
   background: rgba(17, 39, 32, 0.7);
   color: #0b200d;
+  border-color: rgba(17, 39, 32, 0.7);
 }
 
 .accordion-button:not(.collapsed) {
