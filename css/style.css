@@ -135,3 +135,87 @@ a {
   object-fit: contain;
   border-radius: 4px;
 }
+
+
+.hero h1,
+.hero .lead,
+section > .container > h2 {
+  color: #112720;
+}
+
+.brutal-card {
+  background: #ceca96;
+  color: #112720;
+  border: 2px solid #000;
+  border-radius: 5px;
+  box-shadow: 4px 4px #000;
+  padding: 24px;
+}
+
+.brutal-title {
+  color: #112720;
+  font-weight: 900;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.brutal-title span {
+  color: #555;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.brutal-card .form-label,
+.brutal-card .form-check-label {
+  color: #112720;
+  font-weight: 600;
+}
+
+.form-control.brutal-input,
+.form-select.brutal-input {
+  background-color: beige;
+  color: #112720;
+  border: 2px solid #000;
+  border-radius: 5px;
+  box-shadow: 4px 4px #000;
+  font-weight: 600;
+}
+
+.form-control.brutal-input:focus,
+.form-select.brutal-input:focus {
+  background-color: beige;
+  color: #112720;
+  border-color: #2d8cf0;
+  box-shadow: 4px 4px #000;
+}
+
+.brutal-card .form-check-input {
+  border: 2px solid #000;
+  background-color: beige;
+}
+
+.brutal-btn {
+  background: beige;
+  color: #112720;
+  border: 2px solid #000;
+  border-radius: 5px;
+  box-shadow: 4px 4px #000;
+  font-weight: 600;
+  padding: 8px 20px;
+}
+
+.brutal-btn:hover {
+  background: #112720;
+  color: beige;
+  border-color: #000;
+}
+
+.brutal-btn:active {
+  box-shadow: 0 0 #000;
+  transform: translate(3px, 3px);
+}
+
+.brutal-card .invalid-feedback,
+.brutal-card .was-validated .form-check-input:invalid ~ .form-check-label {
+  color: #b42318;
+}
