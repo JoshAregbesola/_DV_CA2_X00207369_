@@ -118,6 +118,7 @@ h3 {
 
 .modal-content {
   background: #112720;
+  border-radius: 6px;
 }
 
 a {
@@ -131,5 +132,5 @@ a {
   width: auto;
   height: auto;
   object-fit: contain;
-  border-radius: 8px;
+  border-radius: 4px;
 }
