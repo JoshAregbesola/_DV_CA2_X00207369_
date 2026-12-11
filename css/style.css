@@ -30,7 +30,7 @@ body {
 
 .panel,
 .card {
-  background: rgba(15, 23, 42, 0.7);
+  background: rgba(255, 255, 255, 0.7);
   border: 1px solid rgba(148, 163, 184, 0.2);
   border-radius: 24px;
   padding: 24px;
@@ -46,7 +46,7 @@ body {
 }
 
 .tag {
-  color: #22d3ee;
+  color: #22ee70;
   text-transform: uppercase;
   letter-spacing: 2px;
   font-size: 0.8rem;
@@ -69,7 +69,7 @@ h3 {
 }
 
 .muted {
-  color: #94a3b8;
+  color: #94b89c;
 }
 
 .btn-purple {
