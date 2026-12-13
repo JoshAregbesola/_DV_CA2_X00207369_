@@ -62,4 +62,15 @@ document.addEventListener('DOMContentLoaded', function () {
     form.classList.remove('was-validated');
     feedback.focus();
   });
+
+  
+  const hobbyModal = document.getElementById('hobbyModal');
+  hobbyModal.addEventListener('show.bs.modal', function (event) {
+    const button = event.relatedTarget;
+    document.getElementById('hobbyModalTitle').textContent = button.dataset.title;
+    document.getElementById('hobbyModalDescription').textContent = button.dataset.description;
+    const image = document.getElementById('hobbyModalImage');
+    image.src = button.dataset.image;
+    image.alt = button.dataset.alt;
+  });
 });

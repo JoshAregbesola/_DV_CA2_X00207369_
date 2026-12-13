@@ -219,3 +219,11 @@ section > .container > h2 {
 .brutal-card .was-validated .form-check-input:invalid ~ .form-check-label {
   color: #b42318;
 }
+
+
+.hobby-photo {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 4px;
+}
