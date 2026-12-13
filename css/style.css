@@ -227,3 +227,11 @@ section > .container > h2 {
   object-fit: cover;
   border-radius: 4px;
 }
+
+
+#projects .form-label,
+#resultCount,
+#noResults,
+footer {
+  color: #112720;
+}
